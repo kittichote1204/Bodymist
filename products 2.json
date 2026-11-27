@@ -1,0 +1,102 @@
+[
+  {
+    "id": "fresh-spray-30",
+    "name": "น้ำหอมฉีดตัว Fresh เล็ก",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "BODY_SCENT_FRESH.jpg",
+    "description": "กลิ่นสดชื่น โปร่งเบา ขนาดพกพา ฉีดได้ทุกที่ตลอดวัน"
+  },
+  {
+    "id": "fresh-spray-100",
+    "name": "น้ำหอมฉีดตัว Fresh ใหญ่",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "BODY_SCENT_FRESH.jpg",
+    "description": "กลิ่นสดชื่น โปร่งเบา ขนาดคุ้มค่า สำหรับใช้ประจำที่บ้าน"
+  },
+  {
+    "id": "sweet-spray-30",
+    "name": "น้ำหอมฉีดตัว Sweet เล็ก",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "BODY_SCENT_SWEET.jpg",
+    "description": "กลิ่นหวานนุ่มนวล อบอุ่นละมุน ขนาดพกพา"
+  },
+  {
+    "id": "sweet-spray-100",
+    "name": "น้ำหอมฉีดตัว Sweet ใหญ่",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "BODY_SCENT_SWEET.jpg",
+    "description": "กลิ่นหวานนุ่มนวล อบอุ่นละมุน ขนาดคุ้มค่า"
+  },
+  {
+    "id": "confident-spray-30",
+    "name": "น้ำหอมฉีดตัว Confident เล็ก",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "BODY_SCENT_CONFIDENT.jpg",
+    "description": "กลิ่นหนักแน่น สุขุม เสริมบุคลิกให้ดูมั่นใจ ขนาดพกพา"
+  },
+  {
+    "id": "confident-spray-100",
+    "name": "น้ำหอมฉีดตัว Confident ใหญ่",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "BODY_SCENT_CONFIDENT.jpg",
+    "description": "กลิ่นหนักแน่น สุขุม เสริมบุคลิกให้ดูมั่นใจ ขนาดคุ้มค่า"
+  },
+  {
+    "id": "romance-spray-30",
+    "name": "น้ำหอมฉีดตัว Romance เล็ก",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "BODY_SCENT_ROMANCE.jpg",
+    "description": "กลิ่นอ่อนหวานแบบโรแมนติก ติดตัวอย่างนุ่มนวล ขนาดพกพา"
+  },
+  {
+    "id": "romance-spray-100",
+    "name": "น้ำหอมฉีดตัว Romance ใหญ่",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "BODY_SCENT_ROMANCE.jpg",
+    "description": "กลิ่นอ่อนหวานแบบโรแมนติก ติดตัวอย่างนุ่มนวล ขนาดคุ้มค่า"
+  },
+  {
+    "id": "fresh-rollon",
+    "name": "โรลออน Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": null,
+    "price": 149,
+    "image": "BODY_SCENT_FRESH.jpg",
+    "description": "โรลออนกลิ่นสดชื่น โปร่งเบา ทาง่าย พกใส่กระเป๋าได้สะดวก"
+  },
+  {
+    "id": "sweet-rollon",
+    "name": "โรลออน Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": null,
+    "price": 149,
+    "image": "BODY_SCENT_SWEET.jpg",
+    "description": "โรลออนกลิ่นหวานนุ่มนวล ทาง่าย พกใส่กระเป๋าได้สะดวก"
+  }
+]
