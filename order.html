@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>สั่งซื้อ | Body Scent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html">BODY SCENT</a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="section-title page-title">สั่งซื้อ</h1>
+      <p class="section-lead">ตรวจสอบรายการสินค้า แล้วกรอกข้อมูลสำหรับติดต่อกลับ</p>
+
+      <form id="orderForm" class="narrow">
+        <div class="form-field">
+          <label for="customerName">ชื่อลูกค้า</label>
+          <input type="text" id="customerName" name="customerName" autocomplete="name" required>
+        </div>
+
+        <div class="form-field">
+          <label for="contact">เบอร์โทร / Line</label>
+          <input type="text" id="contact" name="contact" autocomplete="tel" required>
+          <p class="hint">เบอร์โทรหรือ Line ID ที่เราติดต่อกลับได้</p>
+        </div>
+
+        <div class="form-field">
+          <label for="items">รายการสินค้า</label>
+          <input type="text" id="items" name="items" required>
+        </div>
+
+        <div class="form-field">
+          <label for="total">จำนวนเงินรวม (บาท)</label>
+          <input type="text" id="total" name="total" inputmode="decimal" required>
+        </div>
+
+        <div class="form-field">
+          <label for="note">หมายเหตุ</label>
+          <textarea id="note" name="note" placeholder="ที่อยู่จัดส่งหรือข้อความอื่นๆ (ไม่บังคับ)"></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-solid">ยืนยันสั่งซื้อ</button>
+        </div>
+
+        <p class="form-back"><a href="product.html">กลับไปเลือกสินค้า</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="logo">BODY SCENT</p>
+      <p>Your Scent, Your Mood.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
